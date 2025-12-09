@@ -1,0 +1,15 @@
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\bin\Debug\net8.0\Conversion & Operators_Q3_Conversion.exe
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\bin\Debug\net8.0\Conversion & Operators_Q3_Conversion.deps.json
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\bin\Debug\net8.0\Conversion & Operators_Q3_Conversion.runtimeconfig.json
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\bin\Debug\net8.0\Conversion & Operators_Q3_Conversion.dll
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\bin\Debug\net8.0\Conversion & Operators_Q3_Conversion.pdb
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\obj\Debug\net8.0\Conversion & Operators_Q3_Conversion.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\obj\Debug\net8.0\Conversion & Operators_Q3_Conversion.AssemblyInfoInputs.cache
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\obj\Debug\net8.0\Conversion & Operators_Q3_Conversion.AssemblyInfo.cs
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\obj\Debug\net8.0\Conversion & Operators_Q3_Conversion.csproj.CoreCompileInputs.cache
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\obj\Debug\net8.0\Conversion & Operators_Q3_Conversion.sourcelink.json
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\obj\Debug\net8.0\Conversion & Operators_Q3_Conversion.dll
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\obj\Debug\net8.0\refint\Conversion & Operators_Q3_Conversion.dll
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\obj\Debug\net8.0\Conversion & Operators_Q3_Conversion.pdb
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\obj\Debug\net8.0\Conversion & Operators_Q3_Conversion.genruntimeconfig.cache
+D:\UNITY\CoderSchool\Module 2\Extra\Conversion\Conversion & Operators_Q3_Conversion\obj\Debug\net8.0\ref\Conversion & Operators_Q3_Conversion.dll

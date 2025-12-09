@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UNITY\\CoderSchool\\Module 2\\Extra\\Conversion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE71C1A-D7C0-413C-AF9A-EFFA5B394EEA}|Conversion \u0026 Operators_Q3_Conversion\\Conversion \u0026 Operators_Q3_Conversion.csproj|d:\\unity\\coderschool\\module 2\\extra\\conversion\\conversion \u0026 operators_q3_conversion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE71C1A-D7C0-413C-AF9A-EFFA5B394EEA}|Conversion \u0026 Operators_Q3_Conversion\\Conversion \u0026 Operators_Q3_Conversion.csproj|solutionrelative:conversion \u0026 operators_q3_conversion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\UNITY\\CoderSchool\\Module 2\\Extra\\Conversion\\Conversion \u0026 Operators_Q3_Conversion\\Program.cs",
+              "RelativeDocumentMoniker": "Conversion \u0026 Operators_Q3_Conversion\\Program.cs",
+              "ToolTip": "D:\\UNITY\\CoderSchool\\Module 2\\Extra\\Conversion\\Conversion \u0026 Operators_Q3_Conversion\\Program.cs",
+              "RelativeToolTip": "Conversion \u0026 Operators_Q3_Conversion\\Program.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAIwM0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T18:24:50.637Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
